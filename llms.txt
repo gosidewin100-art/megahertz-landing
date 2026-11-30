@@ -47,7 +47,7 @@
 - [무료 진단 신청](https://megahertz.co.kr/#apply)
 - [업종별 마케팅 대행](https://megahertz.co.kr/service/)
 - [채널별 운영 방법](https://megahertz.co.kr/channels/)
-- [마케팅 대행 칼럼](https://megahertz.co.kr/blog/): 업종별·채널별 실무 가이드 824편
+- [마케팅 대행 칼럼](https://megahertz.co.kr/blog/): 업종별·채널별 실무 가이드 830편
 
 ## 칼럼: 병원·의료(치과·피부과·성형외과·한의원·동물병원)
 - [한의원 홍보, 대행 비용 구성과 계약 전 체크 기준](https://megahertz.co.kr/blog/clinic-promotion-cost.html)
@@ -64,6 +64,7 @@
 - [병원 플레이스 마케팅, 의료법 위반을 피하고 첫 화면을 정리하는 법](https://megahertz.co.kr/blog/hospital-place-marketing-mistakes.html)
 
 ## 칼럼: 법률·세무 전문직
+- [세무사 홍보, 대행사 견적서에서 확인할 5가지 항목](https://megahertz.co.kr/blog/tax-accountant-promotion.html)
 - [노무사 마케팅, 월 비용 구성·맡기는 순서·견적서 체크표](https://megahertz.co.kr/blog/labor-attorney-marketing-cost.html)
 - [세무사 블로그 제작, 맡기기 전 견적 항목과 해지 조건 체크](https://megahertz.co.kr/blog/tax-blog-production.html)
 - [변호사 홈페이지 제작, 광고 규정 위반 없이 문의가 닿게 만드는 법](https://megahertz.co.kr/blog/lawyer-website-design-mistakes.html)
@@ -75,7 +76,6 @@
 - [변호사 블로그 마케팅, 광고 규정 위반 피하고 문의로 잇는 점검법](https://megahertz.co.kr/blog/lawyer-blog-marketing-mistakes.html)
 - [변호사 홈페이지 제작 대행, 광고 규정 확인까지 순서대로 점검하기](https://megahertz.co.kr/blog/lawyer-website-production-process.html)
 - [변호사 숏폼 마케팅 업체, 광고 규정 위반 없이 맡기는 확인 순서](https://megahertz.co.kr/blog/lawyer-shortform-marketing-agency.html)
-- [변호사 플레이스 마케팅 업체, 광고 규정 위반 없이 급한 의뢰인 연락받는 법](https://megahertz.co.kr/blog/lawyer-place-marketing-agency-guide.html)
 
 ## 칼럼: 학원·교육
 - [수학 학원 마케팅, 맡기기 전 비용·순서·기간 체크 기준](https://megahertz.co.kr/blog/math-academy-marketing.html)
@@ -120,6 +120,11 @@
 - [인테리어 숏폼 마케팅, 시공 사례 신뢰를 지키는 점검 순서](https://megahertz.co.kr/blog/interior-shortform-marketing-mistakes.html)
 
 ## 칼럼: 비용·견적·업체 고르는 법
+- [SNS 콘텐츠 제작, 견적서에서 확인할 비용 항목 7가지](https://megahertz.co.kr/blog/sns-content-cost.html)
+- [숏폼 회사, 견적서에서 확인할 5가지와 수정·해지 조건](https://megahertz.co.kr/blog/shortform-company-cost.html)
+- [SNS 관리 대행, 월 비용 구성 5가지와 해지 조건 확인법](https://megahertz.co.kr/blog/sns-management-cost-110.html)
+- [릴스 대행사, 월 비용 구성과 계약 전 체크 기준](https://megahertz.co.kr/blog/reels-agency-cost.html)
+- [블로그 체험단 마케팅, 견적서에서 확인할 5가지 항목](https://megahertz.co.kr/blog/blog-experience-marketing.html)
 - [릴스 제작 비용, 맡기기 전 견적서에서 볼 5가지 기준](https://megahertz.co.kr/blog/reels-production-cost-277.html)
 - [블로그 체험단 대행사, 비용 항목과 맡기는 순서 점검표](https://megahertz.co.kr/blog/blog-experience-agency.html)
 - [숏폼 콘텐츠 제작, 견적서에 꼭 넣을 5가지와 비용 표](https://megahertz.co.kr/blog/shortform-video-cost.html)
@@ -127,25 +132,20 @@
 - [네이버 플레이스 홍보, 맡기기 전 비용·기간·계약 체크 기준](https://megahertz.co.kr/blog/place-promotion-cost.html)
 - [프랜차이즈 홍보, 대행 비용·기간·견적서 체크 기준](https://megahertz.co.kr/blog/franchise-promotion-cost.html)
 - [인스타 가게 홍보, 월 견적 항목과 맡기는 순서 정리](https://megahertz.co.kr/blog/instagram-store-promotion-cost.html)
-- [인스타 피드 광고, 대행 맡기기 전 확인할 비용·순서·기간](https://megahertz.co.kr/blog/instagram-feed-ad-cost.html)
-- [카페 플레이스 마케팅 대행사, 계약 전 질문으로 작업 범위 비교하는 법](https://megahertz.co.kr/blog/cafe-place-marketing-agency-questions.html)
-- [쇼츠 마케팅, 월 비용 구성과 계약 전 체크 기준 5가지](https://megahertz.co.kr/blog/shorts-marketing-cost.html)
-- [회사 블로그, 맡기기 전 비용·견적서·해지 조건 확인 순서](https://megahertz.co.kr/blog/company-blog-cost.html)
-- [스마트플레이스 마케팅, 비용·기간·진행 순서 체크 기준](https://megahertz.co.kr/blog/smartplace-marketing-cost.html)
 
 ## 칼럼: 채널 운영 방법(블로그·플레이스·인스타·숏폼 등)
 - [프랜차이즈 홈페이지 제작 대행, 정보공개서 확인까지 담은 진행 순서](https://megahertz.co.kr/blog/franchise-homepage-production-process.html)
 - [프랜차이즈 인스타 마케팅 대행사, 계약 전 가맹 문의 품질을 가르는 질문](https://megahertz.co.kr/blog/franchise-instagram-marketing-agency-que.html)
 - [프랜차이즈 숏폼 마케팅 대행사, 계약 전 질문으로 가맹 문의 품질 지키는 법](https://megahertz.co.kr/blog/franchise-short-form-agency-questions.html)
+- [인스타 피드 광고, 대행 맡기기 전 확인할 비용·순서·기간](https://megahertz.co.kr/blog/instagram-feed-ad-cost.html)
 - [식당 숏폼 마케팅, 원산지 표시와 메뉴 정보를 먼저 맞추는 점검법](https://megahertz.co.kr/blog/restaurant-shortform-marketing-mistakes.html)
 - [식당 플레이스 마케팅, 메뉴판·원산지·배달앱 정보를 먼저 맞추는 법](https://megahertz.co.kr/blog/restaurant-place-marketing-mistakes.html)
 - [프랜차이즈 블로그 마케팅 대행사, 가맹 문의 품질을 가늠하는 질문 정리](https://megahertz.co.kr/blog/franchise-blog-marketing-agency-question.html)
+- [카페 플레이스 마케팅 대행사, 계약 전 질문으로 작업 범위 비교하는 법](https://megahertz.co.kr/blog/cafe-place-marketing-agency-questions.html)
 - [미용실 숏폼 마케팅 대행, 요금표 확인부터 월 점검까지 한눈에](https://megahertz.co.kr/blog/hair-salon-shortform-agency-process.html)
 - [필라테스 체험단 마케팅 대행, 요금 표시와 협찬 표기까지 점검하는 순서](https://megahertz.co.kr/blog/pilates-experience-marketing-agency-step.html)
-- [릴스 광고 비용, 맡기기 전 견적서에서 볼 5가지 기준](https://megahertz.co.kr/blog/reels-ad-cost.html)
-- [블로그 체험단 비용, 맡기기 전 견적 항목과 확인 기준](https://megahertz.co.kr/blog/blog-experience-cost.html)
-- [인스타 관리 업체, 월 비용 구성과 계약 전 체크 기준](https://megahertz.co.kr/blog/instagram-agency-guide.html)
-- [카페 인스타 마케팅 대행사, 답변 비교표와 계약서 점검 항목](https://megahertz.co.kr/blog/cafe-instagram-agency-questions.html)
+- [쇼츠 마케팅, 월 비용 구성과 계약 전 체크 기준 5가지](https://megahertz.co.kr/blog/shorts-marketing-cost.html)
+- [회사 블로그, 맡기기 전 비용·견적서·해지 조건 확인 순서](https://megahertz.co.kr/blog/company-blog-cost.html)
 
 ## 더 보기
 - 업종·채널 안내와 최근 칼럼 본문 묶음: https://megahertz.co.kr/llms-full.txt
