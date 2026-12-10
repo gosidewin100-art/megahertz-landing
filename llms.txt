@@ -47,7 +47,7 @@
 - [무료 진단 신청](https://megahertz.co.kr/#apply)
 - [업종별 마케팅 대행](https://megahertz.co.kr/service/)
 - [채널별 운영 방법](https://megahertz.co.kr/channels/)
-- [마케팅 대행 칼럼](https://megahertz.co.kr/blog/): 업종별·채널별 실무 가이드 860편
+- [마케팅 대행 칼럼](https://megahertz.co.kr/blog/): 업종별·채널별 실무 가이드 861편
 
 ## 칼럼: 병원·의료(치과·피부과·성형외과·한의원·동물병원)
 - [한의원 홍보, 대행 비용 구성과 계약 전 체크 기준](https://megahertz.co.kr/blog/clinic-promotion-cost.html)
@@ -134,6 +134,7 @@
 - [숏폼 콘텐츠 제작, 견적서에 꼭 넣을 5가지와 비용 표](https://megahertz.co.kr/blog/shortform-video-cost.html)
 
 ## 칼럼: 채널 운영 방법(블로그·플레이스·인스타·숏폼 등)
+- [스마트플레이스 AI 정보, 브리핑 노출 설정 전에 볼 것](https://megahertz.co.kr/blog/smartplace-ai-info-setting.html)
 - [프랜차이즈 인스타 마케팅, 가맹 문의 품질을 지키는 실수 점검법](https://megahertz.co.kr/blog/franchise-instagram-marketing-mistakes.html)
 - [프랜차이즈 블로그 마케팅, 가맹 문의 품질을 지키는 점검 순서](https://megahertz.co.kr/blog/franchise-blog-marketing-mistakes.html)
 - [프랜차이즈 홈페이지 제작, 모집 문구와 문의 품질을 지키는 점검법](https://megahertz.co.kr/blog/franchise-homepage-recruitment-mistakes.html)
@@ -145,7 +146,6 @@
 - [프랜차이즈 홈페이지 제작 대행, 정보공개서 확인까지 담은 진행 순서](https://megahertz.co.kr/blog/franchise-homepage-production-process.html)
 - [카페 블로그 마케팅 대행, 표시·광고 확인부터 월 점검까지 순서 정리](https://megahertz.co.kr/blog/cafe-blog-marketing-agency-process.html)
 - [필라테스 블로그 마케팅, 체험 수업 신청으로 이어지는 글 점검법](https://megahertz.co.kr/blog/pilates-blog-marketing-mistakes.html)
-- [블로그 대행 가격, 비용 표로 보는 견적 확인 기준](https://megahertz.co.kr/blog/blog-agency-price.html)
 
 ## 더 보기
 - 업종·채널 안내와 최근 칼럼 본문 묶음: https://megahertz.co.kr/llms-full.txt
