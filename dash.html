@@ -95,28 +95,11 @@
   .lead .day{font-size:12px;color:var(--muted);margin-left:auto}
   .lead .dt{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5}
   .lead select{margin-top:8px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:700 13px inherit;font-family:inherit;background:var(--card);color:var(--ink)}
-  /* 원고 검수 */
   .tabs button{white-space:nowrap}
-  .tabs.three button{font-size:13px;padding:10px 2px}
   .gate{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 18px}
   .gate p{font-size:14px;color:var(--sub);line-height:1.6;margin-bottom:12px}
-  .gate input,.dr textarea{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:13px;font-size:16px;font-family:inherit;background:var(--card);color:var(--ink)}
+  .gate input{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:13px;font-size:16px;font-family:inherit;background:var(--card);color:var(--ink)}
   .msg{font-size:13.5px;font-weight:700;color:#E11D48;margin-top:10px;line-height:1.5}
-  .dr{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:11px;overflow:hidden}
-  .dr>summary{list-style:none;cursor:pointer;padding:16px}
-  .dr>summary::-webkit-details-marker{display:none}
-  .dr .st{display:inline-block;font-size:12px;font-weight:800;border-radius:6px;padding:3px 8px;background:var(--blue-tint);color:var(--blue-press)}
-  .dr .st.ok{background:#E3F5EA;color:#0F6B3C}.dr .st.re{background:#FDE8EC;color:#B4152F}.dr .st.end{background:var(--line);color:var(--sub)}
-  .dr .ch{font-size:12.5px;color:var(--muted);margin-left:7px}
-  .dr .ti{display:block;font-size:16px;font-weight:800;line-height:1.45;margin-top:8px}
-  .dr .bd{border-top:1px solid var(--line);padding:20px 16px;font-size:16px;line-height:1.8;word-break:keep-all;overflow-wrap:anywhere}
-  .dr .bd p{margin-bottom:16px}.dr .bd h3{font-size:19px;line-height:1.45;margin:30px 0 12px}
-  .dr .bd img{max-width:100%;height:auto;border-radius:8px;display:block;margin-bottom:16px}
-  .dr .bd .ph{background:var(--section);border:1px dashed var(--muted);border-radius:8px;padding:18px;font-size:14px;color:var(--sub);margin-bottom:16px}
-  .dr .bd ul{margin:0 0 16px 20px}
-  .dr .ac{border-top:1px solid var(--line);padding:16px}
-  .dr .ac .btn{margin-top:0}.dr .ac .btn.sub{background:var(--card);color:var(--ink);border:1.5px solid var(--line);margin-top:10px}
-  .dr .nt{font-size:14px;line-height:1.6;color:var(--sub);background:var(--section);border-radius:8px;padding:12px;margin-bottom:12px;white-space:pre-wrap}
 </style>
 <script src="/assets/analytics.js?v=20261116" defer></script>
 </head>
@@ -153,7 +136,6 @@
     <div class="tabs" id="tabs" style="display:none">
       <button id="tabWork" class="on" onclick="showTab('work')">발행 현황<span class="n" id="nWork">0</span></button>
       <button id="tabLead" onclick="showTab('lead')">상담 DB<span class="n" id="nLead">0</span></button>
-      <button id="tabReview" style="display:none" onclick="showTab('review')">원고 검수<span class="n" id="nReview">0</span></button>
     </div>
     <div class="sec" id="secWork">
       <div class="h">채널별 발행 현황 <span style="font-size:12px;font-weight:600;color:var(--muted)">· 눌러서 링크 확인</span></div>
@@ -162,10 +144,6 @@
     <div class="sec" id="secLead" style="display:none">
       <div class="h">들어온 상담 DB <span style="font-size:12px;font-weight:600;color:var(--muted)" id="leadLabel"></span></div>
       <div id="leadList"></div>
-    </div>
-    <div class="sec" id="secReview" style="display:none">
-      <div class="h">원고 검수</div>
-      <div id="reviewBox"></div>
     </div>
     <button class="logout" id="logout">다른 업체 보기</button>
     <div class="foot">궁금한 점은 담당 매니저 또는 <a href="https://open.kakao.com/o/smPqFpRi" target="_blank" rel="noopener">카카오톡 상담</a>으로 문의 주세요.</div>
@@ -183,14 +161,11 @@
 
   // 탭 전환. 선택한 탭은 주소에 남겨서 새로고침해도 그대로 열린다.
   function showTab(which){
-    if(which === "review" && !HUB) which = "work";
-    var lead = (which === "lead"), rev = (which === "review");
-    el("secWork").style.display = (lead || rev) ? "none" : "block";
+    var lead = (which === "lead");
+    el("secWork").style.display = lead ? "none" : "block";
     el("secLead").style.display = lead ? "block" : "none";
-    el("secReview").style.display = rev ? "block" : "none";
-    el("tabWork").className = (lead || rev) ? "" : "on";
+    el("tabWork").className = lead ? "" : "on";
     el("tabLead").className = lead ? "on" : "";
-    el("tabReview").className = rev ? "on" : "";
     try{
       var u = new URL(location.href);
       u.searchParams.set("t", which);
@@ -199,7 +174,7 @@
   }
   window.showTab = showTab;
 
-  // 원고 검수·상담 접수가 따로 있는 고객사. 열람에는 검수 코드가 필요하다.
+  // 상담 접수가 따로 있는 고객사. 열람에는 확인 코드가 필요하다.
   var HUBS = {"세연회계법인":"https://seyeon-tax.pages.dev"}, HUB = "", HD = null;
   function hubKey(){ return "mhz_review_" + HUB; }
   function hubCode(){ try{ return localStorage.getItem(hubKey()) || ""; }catch(e){ return HD && HD.code || ""; } }
@@ -209,65 +184,25 @@
     return fetch(HUB + "/api/hub", o).then(function(r){ return r.json().then(function(j){ j.status = r.status; return j; }); });
   }
   function gate(msg){
-    var h = '<div class="gate"><p>담당자께 전달드린 검수 코드를 입력해 주세요. 한 번 입력하면 이 기기에서는 다시 묻지 않습니다.</p>'+
-      '<input class="gc" autocomplete="off" aria-label="검수 코드" placeholder="검수 코드"><button class="btn">확인</button>'+
+    var h = '<div class="gate"><p>담당자께 전달드린 확인 코드를 입력해 주세요. 한 번 입력하면 이 기기에서는 다시 묻지 않습니다.</p>'+
+      '<input class="gc" autocomplete="off" aria-label="확인 코드" placeholder="확인 코드"><button class="btn">확인</button>'+
       '<div class="msg" role="alert">'+esc(msg||"")+'</div></div>';
-    ["reviewBox","leadList"].forEach(function(id){
+    ["leadList"].forEach(function(id){
       el(id).innerHTML = h;
       var i = el(id).querySelector("input"), b = el(id).querySelector("button");
       b.onclick = function(){ var c = i.value.trim().toUpperCase(); if(c){ b.disabled = true; hubLoad(c); } };
       i.onkeydown = function(e){ if(e.key === "Enter" && !e.isComposing) b.click(); };
     });
-    el("nReview").textContent = el("nLead").textContent = "-";
+    el("nLead").textContent = "-";
     el("kLeadCard").style.display = "none";
   }
   function hubLoad(code, openId){
     return hubCall(null, code).then(function(j){
       if(!j.ok){ if(j.status === 401){ try{ localStorage.removeItem(hubKey()); }catch(e){} } gate(j.error); return; }
       if(code){ try{ localStorage.setItem(hubKey(), code); }catch(e){} }
-      HD = j; HD.code = code || hubCode(); drawReview(openId); drawHubLeads();
+      HD = j; HD.code = code || hubCode(); drawHubLeads();
     }).catch(function(){ gate("연결이 잠시 원활하지 않습니다. 잠시 후 다시 시도해 주세요."); });
   }
-  // 원고는 정해진 표시(## 소제목, - 목록, **굵게**, [이미지: 설명 | 주소])만 화면으로 바꾼다.
-  function md(t){
-    var inl = function(x){ return esc(x).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"); };
-    return String(t||"").replace(/\r/g,"").split(/\n{2,}/).map(function(b){
-      b = b.trim(); if(!b) return "";
-      var m = b.match(/^\[이미지:\s*([^|\]]+)(?:\|\s*(https:\/\/[^\]\s]+)\s*)?\]$/);
-      if(m) return m[2] ? '<img loading="lazy" src="'+esc(m[2])+'" alt="'+esc(m[1].trim())+'">' : '<div class="ph">사진 자리: '+esc(m[1].trim())+'</div>';
-      if(/^## /.test(b)) return "<h3>"+inl(b.slice(3))+"</h3>";
-      if(/^- /.test(b)) return "<ul>"+b.split("\n").map(function(l){ return "<li>"+inl(l.replace(/^- /,""))+"</li>"; }).join("")+"</ul>";
-      return "<p>"+b.split("\n").map(inl).join("<br>")+"</p>";
-    }).join("");
-  }
-  function drawReview(openId){
-    var L = HD.drafts || [], cls = {"검수 완료":" ok","수정 요청":" re","게시 완료":" end"};
-    el("nReview").textContent = L.filter(function(d){ return d.state === "검수 대기"; }).length;
-    if(!L.length){ el("reviewBox").innerHTML = '<div class="gate"><p style="margin:0">지금 검수할 원고가 없습니다.</p></div>'; return; }
-    el("reviewBox").innerHTML = L.map(function(d,i){
-      var a = "";
-      if(d.state === "검수 완료") a = '<div class="nt">검수가 끝났습니다. 순서에 맞춰 게시합니다.</div><button class="btn sub" data-a="ask">고칠 내용이 있어요</button>';
-      else if(d.state === "게시 완료") a = /^https?:\/\//.test(d.link||"") ? '<a class="btn" style="display:block;text-align:center;text-decoration:none" href="'+esc(d.link)+'" target="_blank" rel="noopener">게시된 글 보기</a>' : '<div class="nt" style="margin:0">게시했습니다.</div>';
-      else a = (d.note ? '<div class="nt">보내 주신 수정 요청\n'+esc(d.note)+'</div>' : "") + '<button class="btn" data-a="approve">검수완료</button><button class="btn sub" data-a="ask">고칠 내용이 있어요</button>';
-      return '<details class="dr" data-i="'+i+'"'+(d.id === openId ? " open" : "")+'><summary><span class="st'+(cls[d.state]||"")+'">'+esc(d.state)+'</span><span class="ch">'+esc(d.channel)+(d.plan_at ? " · "+esc(d.plan_at)+" 게시 예정" : "")+'</span><span class="ti">'+esc(d.title)+'</span></summary>'+
-        '<div class="bd">'+md(d.body)+'</div><div class="ac">'+a+'<div class="msg" role="alert"></div></div></details>';
-    }).join("");
-  }
-  el("reviewBox").addEventListener("click", function(e){
-    var b = e.target.closest("button[data-a]"); if(!b) return;
-    var box = b.closest(".dr"), d = HD.drafts[+box.getAttribute("data-i")], act = b.getAttribute("data-a"), ac = box.querySelector(".ac"), msg = ac.querySelector(".msg");
-    if(act === "ask"){
-      ac.innerHTML = '<textarea rows="4" maxlength="1000" aria-label="고칠 내용" placeholder="고칠 부분과 내용을 적어 주세요."></textarea><button class="btn" style="margin-top:10px" data-a="request">수정 요청 보내기</button><button class="btn sub" data-a="back">취소</button><div class="msg" role="alert"></div>';
-      ac.querySelector("textarea").value = d.note || ""; ac.querySelector("textarea").focus(); return;
-    }
-    if(act === "back"){ drawReview(d.id); return; }
-    var note = act === "request" ? ac.querySelector("textarea").value.trim() : "";
-    b.disabled = true;
-    hubCall({action:act, id:d.id, version:d.version, note:note}).then(function(j){
-      if(j.ok){ hubLoad("", d.id); return; }
-      b.disabled = false; msg.textContent = j.error || "다시 시도해 주세요.";
-    }).catch(function(){ b.disabled = false; msg.textContent = "저장되지 않았습니다. 잠시 후 다시 눌러 주세요."; });
-  });
   function drawHubLeads(){
     var L = HD.leads || [], S = ["새 신청","연락함","상담 완료","보류"];
     el("nLead").textContent = el("kLead").textContent = L.length; el("kLeadCard").style.display = "";
@@ -342,12 +277,10 @@
     });
     el("login").style.display="none"; el("dash").style.display="block";
     HUB = HUBS[s.biz] || ""; HD = null;
-    el("tabReview").style.display = HUB ? "" : "none";
-    el("tabs").className = HUB ? "tabs three" : "tabs";
     if(HUB){ if(hubCode()) hubLoad(""); else gate(""); }
     var want = "work";
     try{ want = new URLSearchParams(location.search).get("t") || "work"; }catch(e){}
-    showTab(want === "lead" || want === "review" ? want : "work");
+    showTab(want === "lead" ? want : "work");
     try{ history.replaceState(null,"","?c="+encodeURIComponent(el("code").value.trim())); }catch(e){}
     window.scrollTo(0,0);
   }
